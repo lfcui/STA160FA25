@@ -2,15 +2,15 @@
 
 
 
-#### Demo Links
+<!-- #### Demo Links
 
 | Website | Author | Description |
 |---------|--------|-------------|
 |[Fortune Cookie](https://anson.ucdavis.edu/~lingfei/STA160/demo/fortune_cookie.html) | [Instructor](https://github.com/lfcui)  | This is a simple demo for communication between a webpage and a cloud server. The data received on the website will be sent to the server and the server will return the computation results.       |
 |[Interactive Map](https://anson.ucdavis.edu/~lingfei/STA160/demo/map.html)          | [Instructor](https://github.com/lfcui)   | This is a simple demo of an interactive map with dropdown menu, without communication to a server.           |
-|[Offline App](https://anson.ucdavis.edu/~lingfei/STA160/demo/gray.zip)         | [Instructor](https://github.com/lfcui)   | This is a simple demo of an offline app. It will take an image as input and output a transformed image.   |
+|[Offline App](https://anson.ucdavis.edu/~lingfei/STA160/demo/gray.zip)         | [Instructor](https://github.com/lfcui)   | This is a simple demo of an offline app. It will take an image as input and output a transformed image.   | -->
 
-#### Class Project Links
+## Student Projects
 
 
 | Website | Author | Description |
