@@ -25,7 +25,7 @@ TODO: make a pull request to add your project website link to this page before D
 |[Name](https://link) | Team 7| |
 |[Name](https://link) | Team 8| |
 |[Name](https://link) | Team 9| |
-|[Name](https://link) | Team 10| |
+|[Airbnb Price Explorer](https://himmattoor.github.io/AirbnbWebsite/#/) | Team 10| Visualizing travel affordability across 5 U.S. cities. Come explore our interactive dashboard & uncover data-driven insights!|
 |[Name](https://link) | Team 11| |
 |[Name](https://link) | Team 12| |
 |[Name](https://link) | Team 13| |
